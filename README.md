@@ -17,15 +17,14 @@
 
 ## 👨‍💻 About Me
 
-Aspiring Data Analyst with a strong interest in exploring data, identifying patterns, and presenting meaningful insights.
+Hi! I'm Harsha Naik, an aspiring Data Analyst with an interest in data analytics, business intelligence, and data visualization.
 
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 🐍 Exploring data analysis using Python.
-- 🗄️ Building knowledge of SQL and database management.
-- 📈 Developing skills in Power BI and data visualization.
-- 📑 Working with Excel for data organization and analysis.
-- 🎯 Focused on building practical projects and strengthening analytical skills.
-- 🚀 Excited to explore opportunities in the field of Data Analytics.
+- 📊 Interested in exploring data and uncovering meaningful patterns.
+- 🐍 Familiar with Python for data analysis.
+- 🗄️ Working with SQL for querying and managing data.
+- 📈 Exploring data visualization with Power BI.
+- 📑 Using Excel for data organization and analysis.
+- 🎯 Interested in solving real-world problems through data.
   
 ---
 
