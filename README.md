@@ -55,13 +55,13 @@ Hi! I'm Harsha Naik, an aspiring Data Analyst with an interest in data analytics
 
 ## 📊 Core Analytical Skills
 
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- SQL Queries & Data Manipulation
-- Statistical Analysis
-- Dashboard Development
-- Business Insights & Reporting
+- 🧹 Data Cleaning & Preprocessing
+- 🔍 Exploratory Data Analysis (EDA)
+- 🗄️ SQL Queries & Data Manipulation
+- 📈 Data Visualization
+- 📊 Dashboard Development
+- 📉 Statistical Analysis
+- 💡 Analytical Thinking & Problem Solving
   
 ---
 
