@@ -26,7 +26,7 @@ Aspiring Data Analyst with a strong interest in exploring data, identifying patt
 ## 🛠️ Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,mysql,excel,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode" />
 </p>
 
 <p align="left">
