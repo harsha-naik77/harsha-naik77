@@ -1,16 +1,72 @@
-## Hi there 👋
 
-<!--
-**harsha-naik77/harsha-naik77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi 👋, I'm Harsha Naik</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Data Analyst | Python | SQL | Excel | Power BI</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Transforming Data into Meaningful Insights 📊
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+Aspiring Data Analyst with a strong interest in exploring data, identifying patterns, and presenting meaningful insights.
+
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Exploring data analysis using Python.
+- 🗄️ Building knowledge of SQL and database management.
+- 📈 Developing skills in Power BI and data visualization.
+- 📑 Working with Excel for data organization and analysis.
+- 🎯 Focused on building practical projects and strengthening analytical skills.
+- 🚀 Excited to explore opportunities in the field of Data Analytics.
+  
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,mysql,excel,git,github,vscode" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+</p>
+
+---
+
+## 📊 Core Analytical Skills
+
+- Data Cleaning & Preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- SQL Queries & Data Manipulation
+- Statistical Analysis
+- Dashboard Development
+- Business Insights & Reporting
+  
+---
+
+## 🤝 Let's Connect
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/harsha-naik-5578b2397/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:naikharsha452@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>✨ Turning Data into Meaningful Insights! 📊</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my GitHub profile!
+</p>
