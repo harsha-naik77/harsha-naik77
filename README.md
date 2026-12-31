@@ -78,11 +78,13 @@ Hi! I'm Harsha Naik, an aspiring Data Analyst with an interest in data analytics
 
 ---
 
+
 <p align="center">
-  <b>✨ Turning Data into Meaningful Insights! 📊</b>
+  ✨ <b>Thanks for stopping by!</b>
 </p>
 
 <p align="center">
-  Thanks for visiting my GitHub profile!
+  Feel free to explore my repositories and connect with me.
 </p>
+
 
