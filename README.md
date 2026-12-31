@@ -70,3 +70,9 @@ Aspiring Data Analyst with a strong interest in exploring data, identifying patt
 <p align="center">
   Thanks for visiting my GitHub profile!
 </p>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=harsha-naik77&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
