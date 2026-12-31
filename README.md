@@ -1,10 +1,14 @@
 
 <h1 align="center">Hi 👋, I'm Harsha Naik</h1>
 
-<h3 align="center">Data Analyst | Python | SQL | Excel | Power BI</h3>
+<h3 align="center">Aspiring Data Analyst | Python | SQL | Excel | Power BI</h3>
 
 <p align="center">
-  Transforming Data into Meaningful Insights 📊
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Turning+Data+into+Insights;Exploring+Data+Analytics;Python+%7C+SQL+%7C+Power+BI" />
+</p>
+
+<p align="center">
+  📊 Turning Data into Meaningful Insights
 </p>
 
 ---
